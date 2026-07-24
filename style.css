@@ -1,0 +1,47 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.css-grid,.css-grid-input{
+    display: grid;
+    grid-template-columns: 200px 150px 100px;
+    row-gap: 10px;
+    align-items: center;
+    column-gap: 10px;
+    margin-bottom: 10px;
+}
+.css-grid-input{
+    display: grid;
+    grid-template-columns: 200px 150px 100px;
+    row-gap: 10px;
+    column-gap: 10px;
+    margin-bottom: 10px;
+    align-items: stretch;
+}
+.css-inp, .css-date{
+    font-size:15px;
+    padding:6px;
+}
+.css-date{
+    cursor: pointer;
+}
+.css-add-btn{ 
+    font-size: 15px;
+    background-color: green;
+    border: none;
+    color:white;
+    cursor: pointer;
+}
+.css-todo-name,.css-todo-date{
+    font-size: 15px;
+}
+.css-todo-btn{
+    background-color: darkred;
+    border: none;
+    color:white;
+    cursor: pointer;
+    padding: 10px 0px;
+}
+.css-p-heading{
+    font-weight: 600;
+    font-size: 18px;
+}
